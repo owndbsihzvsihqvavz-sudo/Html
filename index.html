@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ada Surat Buat Adekk ✨</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    * {
+
+      box-sizing: border-box;
+
+      margin: 0;
+
+      padding: 0;
+
+      font-family: 'Quicksand', sans-serif;
+
+    }
+
+
+
+    body {
+
+      min-height: 100vh;
+
+      background: radial-gradient(circle at top left, #281b47, #110b22 70%);
+
+      color: #f3e8ff;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      overflow-x: hidden;
+
+      position: relative;
+
+      padding: 20px;
+
+    }
+
+
+
+    .bg-shape {
+
+      position: fixed;
+
+      border: 2px solid rgba(255, 255, 255, 0.06);
+
+      border-radius: 18px;
+
+      pointer-events: none;
+
+      animation: float 9s infinite ease-in-out;
+
+    }
+
+    .s1 { width: 85px; height: 85px; top: 12%; left: 10%; animation-delay: 0s; }
+
+    .s2 { width: 65px; height: 65px; top: 28%; right: 12%; animation-delay: 2s; }
+
+    .s3 { width: 95px; height: 95px; bottom: 20%; left: 8%; animation-delay: 4s; }
+
+    .s4 { width: 75px; height: 75px; bottom: 15%; right: 14%; animation-delay: 1s; }
+
+    .s5 { width: 55px; height: 55px; bottom: 6%; left: 26%; animation-delay: 3s; }
+
+
+
+    @keyframes float {
+
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+
+      50% { transform: translateY(-16px) rotate(8deg); }
+
+    }
+
+
+
+    .music-pill {
+
+      position: fixed;
+
+      top: 18px;
+
+      right: 18px;
+
+      background: rgba(255, 255, 255, 0.08);
+
+      border: 1px solid rgba(255, 255, 255, 0.16);
+
+      backdrop-filter: blur(8px);
+
+      color: #fff;
+
+      padding: 8px 16px;
+
+      border-radius: 999px;
+
+      font-size: 13px;
+
+      font-weight: 600;
+
+      cursor: pointer;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+      z-index: 100;
+
+      transition: all 0.25s ease;
+
+    }
+
+
+
+    .music-pill:hover {
+
+      background: rgba(255, 255, 255, 0.16);
+
+      transform: scale(1.03);
+
+    }
+
+
+
+    .envelope-screen {
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      gap: 28px;
+
+      z-index: 10;
+
+      transition: opacity 0.5s ease, transform 0.5s ease;
+
+    }
+
+
+
+    .envelope-screen.hidden {
+
+      opacity: 0;
+
+      pointer-events: none;
+
+      transform: scale(0.92);
+
+      position: absolute;
+
+    }
+
+
+
+    .envelope-box {
+
+      width: 170px;
+
+      height: 118px;
+
+      background: linear-gradient(145deg, #f48fb1, #e06c9f);
+
+      border-radius: 16px;
+
+      position: relative;
+
+      box-shadow: 0 18px 40px rgba(244, 143, 177, 0.25);
+
+      overflow: hidden;
+
+      animation: pulseEnv 3s infinite ease-in-out;
+
+    }
+
+
+
+    @keyframes pulseEnv {
+
+      0%, 100% { transform: translateY(0); }
+
+      50% { transform: translateY(-6px); }
+
+    }
+
+
+
+    .envelope-flap {
+
+      position: absolute;
+
+      top: 0;
+
+      left: 0;
+
+      width: 0;
+
+      height: 0;
+
+      border-left: 85px solid transparent;
+
+      border-right: 85px solid transparent;
+
+      border-top: 64px solid #ff4d8d;
+
+    }
+
+
+
+    .btn-open {
+
+      background: rgba(255, 255, 255, 0.08);
+
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+
+      color: #fff;
+
+      padding: 12px 42px;
+
+      border-radius: 14px;
+
+      font-size: 16px;
+
+      font-weight: 700;
+
+      cursor: pointer;
+
+      letter-spacing: 0.4px;
+
+      transition: all 0.25s ease;
+
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    }
+
+
+
+    .btn-open:hover {
+
+      background: #ff4d8d;
+
+      border-color: #ff4d8d;
+
+      transform: translateY(-2px);
+
+    }
+
+
+
+    .letter-card {
+
+      background: rgba(34, 24, 62, 0.88);
+
+      border: 1px solid rgba(255, 133, 179, 0.25);
+
+      backdrop-filter: blur(14px);
+
+      border-radius: 24px;
+
+      padding: 28px 22px;
+
+      max-width: 440px;
+
+      width: 100%;
+
+      max-height: 82vh;
+
+      display: flex;
+
+      flex-direction: column;
+
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45), 0 0 25px rgba(255, 77, 141, 0.12);
+
+      z-index: 10;
+
+      opacity: 0;
+
+      transform: translateY(20px) scale(0.96);
+
+      pointer-events: none;
+
+      transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+
+      position: absolute;
+
+      margin-top: 28px;
+
+    }
+
+
+
+    .letter-card.visible {
+
+      opacity: 1;
+
+      transform: translateY(0) scale(1);
+
+      pointer-events: auto;
+
+      position: relative;
+
+    }
+
+
+
+    .letter-header {
+
+      text-align: center;
+
+      margin-bottom: 16px;
+
+      padding-bottom: 12px;
+
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    }
+
+
+
+    .letter-header h2 {
+
+      font-size: 17px;
+
+      line-height: 1.4;
+
+      color: #ff85b3;
+
+    }
+
+
+
+    .letter-body {
+
+      font-size: 14.5px;
+
+      line-height: 1.75;
+
+      color: #f4eeff;
+
+      margin-bottom: 20px;
+
+      overflow-y: auto;
+
+      padding-right: 6px;
+
+      white-space: pre-line;
+
+    }
+
+
+
+    .letter-body::-webkit-scrollbar {
+
+      width: 4px;
+
+    }
+
+    .letter-body::-webkit-scrollbar-thumb {
+
+      background: rgba(255, 133, 179, 0.35);
+
+      border-radius: 4px;
+
+    }
+
+
+
+    .cursor {
+
+      display: inline-block;
+
+      width: 2px;
+
+      height: 15px;
+
+      background-color: #ff85b3;
+
+      margin-left: 2px;
+
+      vertical-align: middle;
+
+      animation: blink 0.8s infinite;
+
+    }
+
+
+
+    @keyframes blink {
+
+      0%, 50% { opacity: 1; }
+
+      51%, 100% { opacity: 0; }
+
+    }
+
+
+
+    .letter-actions {
+
+      display: flex;
+
+      gap: 10px;
+
+      justify-content: center;
+
+      padding-top: 4px;
+
+    }
+
+
+
+    .btn-action {
+
+      flex: 1;
+
+      padding: 12px 16px;
+
+      border-radius: 12px;
+
+      border: none;
+
+      font-size: 14px;
+
+      font-weight: 700;
+
+      cursor: pointer;
+
+      text-decoration: none;
+
+      text-align: center;
+
+      transition: transform 0.2s ease, opacity 0.2s ease;
+
+    }
+
+
+
+    .btn-action:hover {
+
+      transform: translateY(-2px);
+
+      opacity: 0.92;
+
+    }
+
+
+
+    .btn-reply {
+
+      background: linear-gradient(135deg, #ff4d8d, #d93875);
+
+      color: #fff;
+
+    }
+
+
+
+    .btn-close {
+
+      background: rgba(255, 255, 255, 0.1);
+
+      color: #e2d6f8;
+
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <div class="bg-shape s1"></div>
+
+  <div class="bg-shape s2"></div>
+
+  <div class="bg-shape s3"></div>
+
+  <div class="bg-shape s4"></div>
+
+  <div class="bg-shape s5"></div>
+
+
+
+  <button class="music-pill" id="musicToggle" onclick="toggleMusic()">
+
+    <span id="musicIcon">🔇</span>
+
+    <span id="musicLabel">Lagu: OFF</span>
+
+  </button>
+
+
+
+  <!-- Taruh file lagu.mp3 di folder yang SAMA dengan index.html -->
+
+  <audio id="bgMusic" loop preload="auto">
+
+    <source src="lagu.mp3" type="audio/mpeg">
+
+  </audio>
+
+
+
+  <div class="envelope-screen" id="envelopeScreen">
+
+    <div class="envelope-box">
+
+      <div class="envelope-flap"></div>
+
+    </div>
+
+    <button class="btn-open" onclick="openLetter()">Buka</button>
+
+  </div>
+
+
+
+  <div class="letter-card" id="letterCard">
+
+    <div class="letter-header">
+
+      <h2>Makasihh yaaa udahh jadii yangg terbaikk dii tahunn inii ✨</h2>
+
+    </div>
+
+
+
+    <div class="letter-body" id="letterBody"></div>
+
+
+
+    <div class="letter-actions">
+
+      <!-- Ganti 6281234567890 dengan nomor WA lu -->
+
+      <a class="btn-action btn-reply" href="https://wa.me/6281234567890?text=Waalaikumsalam%20mass%2C%20makasih%20suratnya%20%F0%9F%A4%8D" target="_blank">Balas</a>
+
+      <button class="btn-action btn-close" onclick="closeLetter()">Tutup</button>
+
+    </div>
+
+  </div>
+
+
+
+  <script>
+
+    const rawLetterText = `Assalamualaikum adekk. Haloo ✨✨ Makasihh yaaa udahh jadii yangg terbaikk buatt mass dii tahun ini.
+
+
+
+Jujurr, nggakk gampangg ngelewatinn satuu tahunn penuhh, tapii semenjakk adekk datengg lagii bikinn banyakk bagiann dii dalamnyaa terasaa jauhh lebihh ringann dann berkesann. Mass mintaa maaff yaaa kaloo beberapaa bulann inii mass seringg bikinn adekk ngerasaa berdosaa, masihh seringg chatt adekk.
+
+
+
+Dii hatii mass, adekk yangg palingg istimewaa. Dann mass harapp adekk jugaa ngerasainn hall yangg samaa. Mass mintaa maaff lagii kaloo kataa kataa inii bikinn adekk ngerasaa berdosaa samaa Allah. Jujurr mass jugaa nggakk bisaa kaloo lostt contactt samaa adekk, makanyaa ituu mass kadangg kadangg seringg khilaff chatt yaaa pengenn tauu kabarr adekk, tapii mass jugaa nggakk mauu adekk terjerumuss dosaa garaa garaa mass. Jadii kitaa salingg supportt darii jauhh yaaa dekk.
+
+
+
+Semangatt yaaa hijrahh buatt jadii yangg lebihh baikk dekk. Adekk fokuss ajaa buatt hijrahh, jangann kepikirann inii ituu tentangg mass okeeii. Mass baikk baikk ajaa.
+
+
+
+Makasihh buatt setiapp ceritaa, tawaa, dann semuaa hall baikk yangg udahh kitaa lewatinn barengg. Dann mass teruss berdoaa semogaa kitaa dii berikann hasill yangg kitaa inginkann aamiinn 🤲🤲
+
+
+
+Intinyaa, mass bersyukurr bangett.`;
+
+
+
+    const audio = document.getElementById('bgMusic');
+
+    const musicLabel = document.getElementById('musicLabel');
+
+    const musicIcon = document.getElementById('musicIcon');
+
+    const envelopeScreen = document.getElementById('envelopeScreen');
+
+    const letterCard = document.getElementById('letterCard');
+
+    const letterBody = document.getElementById('letterBody');
+
+
+
+    let isPlaying = false;
+
+    let typingTimeout = null;
+
+    let charIndex = 0;
+
+
+
+    function updateMusicUI(playing) {
+
+      isPlaying = playing;
+
+      if (playing) {
+
+        musicLabel.textContent = 'Lagu: ON';
+
+        musicIcon.textContent = '🔊';
+
+      } else {
+
+        musicLabel.textContent = 'Lagu: OFF';
+
+        musicIcon.textContent = '🔇';
+
+      }
+
+    }
+
+
+
+    function playMusic() {
+
+      audio.play().then(() => {
+
+        updateMusicUI(true);
+
+      }).catch((err) => {
+
+        console.warn('Audio gagal diputar:', err);
+
+        updateMusicUI(false);
+
+      });
+
+    }
+
+
+
+    function toggleMusic() {
+
+      if (isPlaying) {
+
+        audio.pause();
+
+        updateMusicUI(false);
+
+      } else {
+
+        playMusic();
+
+      }
+
+    }
+
+
+
+    function startTyping() {
+
+      clearTimeout(typingTimeout);
+
+      charIndex = 0;
+
+      letterBody.innerHTML = '<span class="cursor"></span>';
+
+
+
+      function typeNext() {
+
+        if (charIndex < rawLetterText.length) {
+
+          const currentSlice = rawLetterText.slice(0, charIndex + 1);
+
+          letterBody.textContent = currentSlice;
+
+          const cursor = document.createElement('span');
+
+          cursor.className = 'cursor';
+
+          letterBody.appendChild(cursor);
+
+          charIndex++;
+
+          letterBody.scrollTop = letterBody.scrollHeight;
+
+          typingTimeout = setTimeout(typeNext, 26);
+
+        } else {
+
+          letterBody.textContent = rawLetterText;
+
+        }
+
+      }
+
+
+
+      typeNext();
+
+    }
+
+
+
+
+
+    function openLetter() {
+
+      envelopeScreen.classList.add('hidden');
+
+      letterCard.classList.add('visible');
+
+      playMusic();
+
+      startTyping();
+
+    }
+
+
+
+    function closeLetter() {
+
+      clearTimeout(typingTimeout);
+
+      letterCard.classList.remove('visible');
+
+      envelopeScreen.classList.remove('hidden');
+
+    }
+
+  </script>
+
+</body>
+
+</html>
